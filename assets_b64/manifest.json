@@ -1,0 +1,66 @@
+{
+ "assets/fonts/PressStart2P.ttf": {
+  "crc32": 4045856595,
+  "size": 118204
+ },
+ "assets/level_pool.json": {
+  "crc32": 1783977378,
+  "size": 561008
+ },
+ "assets/sfx/brick.wav": {
+  "crc32": 3552406432,
+  "size": 2248
+ },
+ "assets/sfx/brick_destroy.wav": {
+  "crc32": 85849597,
+  "size": 3572
+ },
+ "assets/sfx/combo.wav": {
+  "crc32": 1272082952,
+  "size": 3130
+ },
+ "assets/sfx/explosion.wav": {
+  "crc32": 3547133070,
+  "size": 11068
+ },
+ "assets/sfx/hardfloor.wav": {
+  "crc32": 2254896146,
+  "size": 5336
+ },
+ "assets/sfx/jackpot.wav": {
+  "crc32": 3802024661,
+  "size": 26504
+ },
+ "assets/sfx/laser.wav": {
+  "crc32": 2625936053,
+  "size": 4012
+ },
+ "assets/sfx/launch.wav": {
+  "crc32": 479509266,
+  "size": 5336
+ },
+ "assets/sfx/life_lost.wav": {
+  "crc32": 2543597802,
+  "size": 13274
+ },
+ "assets/sfx/lose.wav": {
+  "crc32": 277028440,
+  "size": 22094
+ },
+ "assets/sfx/paddle.wav": {
+  "crc32": 1235898035,
+  "size": 2690
+ },
+ "assets/sfx/powerup.wav": {
+  "crc32": 2367819268,
+  "size": 7982
+ },
+ "assets/sfx/win.wav": {
+  "crc32": 1802531588,
+  "size": 22094
+ },
+ "engine/level_pool.json": {
+  "crc32": 1783977378,
+  "size": 561008
+ }
+}
