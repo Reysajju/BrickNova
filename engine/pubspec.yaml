@@ -1,0 +1,12 @@
+name: bricknova_engine
+description: Pure-Dart game core for BrickNova - auto-difficulty brick breaker (no Flutter imports, runs headless).
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+
+dev_dependencies:
+  test: ^1.24.0
